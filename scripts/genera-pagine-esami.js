@@ -260,7 +260,6 @@ const T = {
   },
 };
 
-const TEL1 = '+39 0932 954441';
 const TEL2 = '+39 351 374 6102';
 const PRENOTA_BASE = 'https://referteco-production.up.railway.app/prenota';
 
@@ -520,7 +519,7 @@ ${correlati
       "@type": "MedicalBusiness",
       "@id": "${BASE}/#business",
       "name": "Studio Ecografico Dr. Salvatore Susino",
-      "telephone": ["+39-0932-954441", "+39-351-3746102"],
+      "telephone": "+39-351-3746102",
       "address": {
         "@type": "PostalAddress",
         "streetAddress": "Via dell'Arno, 34",
@@ -622,7 +621,6 @@ ${info && info.perche ? `
 ${bloccoPreparazione(esame.id, t)}${feeBlock}
         <div class="btn-stack content-spaced">
           <a class="btn btn-primary" href="${esc(prenotaUrl)}" rel="noopener">${t.bookThis}</a>
-          <a class="btn btn-outline" href="tel:+390932954441">${t.call} ${TEL1}</a>
           <a class="btn btn-outline" href="tel:+393513746102">${t.call} ${TEL2}</a>
         </div>
 
@@ -662,7 +660,7 @@ ${faq
   <footer class="site-footer">
     <div class="container footer-grid">
       <div><strong>Studio Ecografico Dr. Salvatore Susino</strong> Via dell'Arno, 34 — Pozzallo (RG)<br>${isEN ? 'Mon–Fri' : 'Lun–Ven'} 9:00–12:30 · 15:00–19:00<br>${isEN ? 'VAT no. (P. IVA)' : 'P. IVA'} 01737560886</div>
-      <div>Tel. <a href="tel:+390932954441">${TEL1}</a> · <a href="tel:+393513746102">${TEL2}</a></div>
+      <div>Tel. <a href="tel:+393513746102">${TEL2}</a></div>
       <div class="footer-links"><a href="${t.bookPage}">${t.navPrenota}</a> <a href="https://g.page/r/CQUbXzXQvvzqEBM/review" target="_blank" rel="noopener">${t.navRecensione}</a></div>
     </div>
   </footer>

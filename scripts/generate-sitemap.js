@@ -46,6 +46,15 @@ for (const en of [
   pages.push({ loc: en, priority: '0.6', changefreq: 'monthly' });
 }
 
+/* Dicembre 2026: su 81 URL Google ne indicizza solo 2. Per concentrare la
+   scansione sulle pagine italiane (il pubblico principale), le versioni EN
+   restano online e collegate con hreflang ma escono dalla sitemap.
+   Per rimetterle: INCLUDI_EN = true e rilanciare lo script. */
+const INCLUDI_EN = false;
+if (!INCLUDI_EN) {
+  for (let i = pages.length - 1; i >= 0; i--) if (/-en\.html$/.test(pages[i].loc)) pages.splice(i, 1);
+}
+
 const fileDi = (loc) => path.join(ROOT, loc === '/' ? 'index.html' : loc.slice(1));
 
 /* Solo pagine che esistono e che non sono marcate noindex:

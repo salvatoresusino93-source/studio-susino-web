@@ -24,7 +24,7 @@ const indirizzo = {
   addressCountry: 'IT',
 };
 const geo = { '@type': 'GeoCoordinates', latitude: 36.7299582, longitude: 14.8483942 };
-const telefoni = ['+39-0932-954441', '+39-351-3746102'];
+const telefoni = ['+39-351-3746102'];
 const orari = [
   { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '09:00', closes: '12:30' },
   { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'], opens: '15:00', closes: '19:00' },
@@ -59,7 +59,7 @@ function grafo(isEN) {
         availableService: servizi.map((name) => ({ '@type': 'MedicalProcedure', name })),
         areaServed: ['Pozzallo', 'Modica', 'Ispica', 'Scicli', 'Ragusa'].map((name) => ({ '@type': 'City', name })),
         subOrganization: { '@id': BASE + '/#physician' },
-        sameAs: [mappa],
+        sameAs: [mappa, 'https://www.facebook.com/profile.php?id=61579056111868'],
         priceRange: '€€',
       },
       {

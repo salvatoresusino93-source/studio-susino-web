@@ -7,7 +7,7 @@ window.SEO_CONFIG = {
   org: {
     name: 'Studio Ecografico Dr. Salvatore Susino',
     email: 'salvatoresusino.md@gmail.com',
-    phones: ['+39-0932-954441', '+39-351-3746102'],
+    phones: ['+39-351-3746102'],
     street: "Via dell'Arno, 34 (presso Arcobaleno Dentisti)",
     locality: 'Pozzallo',
     region: 'RG',
