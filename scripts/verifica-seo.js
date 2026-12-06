@@ -79,7 +79,8 @@ for (const f of Object.keys(pagine).filter((f) => !f.endsWith('-en.html'))) {
 const sitemap = [...fs.readFileSync(path.join(ROOT, 'sitemap.xml'), 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
 const indicizzabili = Object.keys(pagine).filter((f) => !pagine[f].noindex).map(url);
 for (const u of sitemap) if (!indicizzabili.includes(u)) errori.push(`sitemap: ${u} non esiste o e' noindex`);
-for (const u of indicizzabili) if (!sitemap.includes(u)) errori.push(`sitemap: manca ${u}`);
+// Le pagine EN sono escluse dalla sitemap per scelta (INCLUDI_EN in generate-sitemap.js)
+for (const u of indicizzabili) if (!sitemap.includes(u) && !/-en\.html$/.test(u)) errori.push(`sitemap: manca ${u}`);
 
 for (const esame of Object.keys(pagine).filter((f) => /^(ecografia|ecocolordoppler)-/.test(f))) {
   const da = Object.keys(pagine).filter((f) => f !== esame && pagine[f].link.has(esame));

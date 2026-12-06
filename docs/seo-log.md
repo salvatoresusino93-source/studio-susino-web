@@ -6,6 +6,21 @@ Quando decidi su una proposta o un "Da verificare", spunta la casella e aggiungi
 
 <!-- NUOVE VOCI SOTTO QUESTA RIGA -->
 
+## 2026-12-06 — Indicizzazione ferma: NAP, sameAs, sitemap solo IT
+
+**Fonte dati:** Search Console (proprietà https://studiosusino.it/), 90 giorni: 17 clic, 453 impressioni, quasi solo query sul nome. Indicizzazione: 2 pagine indicizzate (home, prenota) su 81; 36 "scansionata, ma non indicizzata", 41 "rilevata, ma non indicizzata". Scheda Google: 0 recensioni; in "ecografia pozzallo" 3° su 3 nel pacchetto locale, assente dai risultati organici.
+
+### Modifiche fatte
+- Telefono 0932 954441 rimosso ovunque (testo, pulsanti, JSON-LD, generatore, js/esame.js, docs GBP): resta solo +39 351 374 6102, uguale alla scheda Google (decisione del medico).
+- `sameAs` del MedicalClinic: aggiunta la pagina Facebook dello studio.
+- `generate-sitemap.js`: le pagine EN escono dalla sitemap (`INCLUDI_EN = false`), restano online con hreflang; `verifica-seo.js` adeguato. Sitemap da 67 a 34 URL.
+
+### Da fare fuori dal repo
+- [ ] Search Console: inviare di nuovo la sitemap e richiedere l'indicizzazione delle pagine principali.
+- [ ] Link in entrata: link al sito dalla pagina Facebook, Pagine Gialle/Bianche, sito di Arcobaleno Dentisti.
+- [ ] Scheda Google: foto reali dello studio, categoria secondaria, recensioni con QR.
+- [ ] Profilo MioDottore: il medico non è più iscritto ma il profilo (con indirizzo e prezzi) compare ancora su Google.
+
 ## 2026-09-28 — Sessione periodica (3)
 
 **Fonte dati:** audit automatico (nessun testo Search Console in questa sessione)

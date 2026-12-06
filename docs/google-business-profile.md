@@ -89,7 +89,7 @@ D: Quanto costa un'ecografia?
 R: L'onorario è di 80 € per ogni esame, ecocolordoppler compresi. Sono compresi il referto, le immagini e la spiegazione. La ricevuta è valida per la detrazione fiscale. Dettagli su studiosusino.it/tariffe.html.
 
 D: Come si prenota?
-R: Online su studiosusino.it/prenota.html: scegli l'esame, poi il giorno e l'orario tra quelli liberi. Oppure per telefono allo 0932 954441 o al 351 374 6102. Non serve l'impegnativa: se hai la richiesta del medico e gli esami precedenti, portali con te.
+R: Online su studiosusino.it/prenota.html: scegli l'esame, poi il giorno e l'orario tra quelli liberi. Oppure per telefono al 351 374 6102. Non serve l'impegnativa: se hai la richiesta del medico e gli esami precedenti, portali con te.
 
 D: Quanto si aspetta per avere l'appuntamento?
 R: Lo vedi subito dalla prenotazione online, che mostra i giorni e gli orari davvero liberi a partire dal primo disponibile. Si riceve su appuntamento dal lunedì al venerdì.
@@ -123,8 +123,7 @@ Tutte le informazioni sull'esame: https://studiosusino.it/ecografia-addome.html
 ```
 Indirizzo: Via dell'Arno, 34 — 97016 Pozzallo (RG)
 Orari: lunedì–venerdì 9:00–12:30 e 15:00–19:00; sabato e domenica chiuso
-Telefono principale: +39 0932 954441
-Telefono aggiuntivo: +39 351 374 6102
+Telefono principale: +39 351 374 6102 (lo 0932 954441 non si usa più, dicembre 2026)
 Email: salvatoresusino.md@gmail.com
 Sito web: https://studiosusino.it/
 Link appuntamenti: https://studiosusino.it/prenota.html

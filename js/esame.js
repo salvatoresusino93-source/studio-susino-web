@@ -7,7 +7,7 @@
   const T = EN
     ? {
         notFoundTitle: 'Exam not found',
-        notFoundText: 'This address does not match any scan. Look for your scan in the list or call the practice on +39 0932 954441.',
+        notFoundText: 'This address does not match any scan. Look for your scan in the list or call the practice on +39 351 374 6102.',
         backToScans: 'Back to scans',
         notFoundDocTitle: 'Exam not found — Dr. Salvatore Susino Ultrasound Practice',
         why: 'Why it is done',
@@ -28,7 +28,7 @@
       }
     : {
         notFoundTitle: 'Esame non trovato',
-        notFoundText: 'Questo indirizzo non corrisponde a nessun esame. È possibile cercare l’esame nell’elenco oppure chiamare lo studio al +39 0932 954441.',
+        notFoundText: 'Questo indirizzo non corrisponde a nessun esame. È possibile cercare l’esame nell’elenco oppure chiamare lo studio al +39 351 374 6102.',
         backToScans: 'Torna agli esami',
         notFoundDocTitle: 'Esame non trovato — Studio Ecografico Dr. Salvatore Susino',
         why: 'Perché si fa',
@@ -169,7 +169,6 @@
     '<a class="btn btn-outline" href="' + listPage + '">' + T.backToList + '</a>' +
     '</div>' +
     '<p class="exam-note">' + T.byPhone +
-    '<a href="tel:+390932954441">+39 0932 954441</a> · ' +
     '<a href="tel:+393513746102">+39 351 374 6102</a></p>' +
     '</div>' +
     '<p class="exam-disclaimer">' + T.disclaimer + '</p>' +

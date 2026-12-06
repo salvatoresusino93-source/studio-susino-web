@@ -133,7 +133,7 @@
     availableAtOrFrom: {
       '@type': 'MedicalBusiness',
       name: cfg.siteName,
-      telephone: ['+39-0932-954441', '+39-351-3746102'],
+      telephone: ['+39-351-3746102'],
       address: {
         '@type': 'PostalAddress',
         streetAddress: "Via dell'Arno, 34",
