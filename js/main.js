@@ -19,7 +19,7 @@
   // sempre a portata di dito, senza dover scorrere fino in fondo. Su schermi larghi è
   // nascosta dal CSS (c'è già «Prenota» nel menu in alto). Sul telefono prende il posto
   // del pulsante WhatsApp tondo, che entra nella barra.
-  const PRENOTA = 'https://referteco-production.up.railway.app/prenota';
+  const PRENOTA = 'https://prenota.studiosusino.it/prenota';
   // Nelle pagine esame porta al modulo con l'esame già scelto: stesso link del pulsante sotto
   // il titolo. Solo quello: nell'elenco esami ci sono tanti link diversi, lì resta generico.
   const conEsame = document.querySelector('.hero-prenota a[href^="' + PRENOTA + '?esame="]');
