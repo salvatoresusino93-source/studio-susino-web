@@ -16,10 +16,12 @@ const BASE = 'https://studiosusino.it';
 
 /* ------------------------------------------------------------------ */
 /* Onorario                                                            */
-/* MOSTRA: false nasconde l’onorario nelle pagine esame (decisione del medico del 31/10/2026). */
+/* MOSTRA: true mostra l’onorario nelle pagine esame (riquadro «In breve» e sezione «Quanto costa»). */
+/* Storia: nascosto il 31/10/2026, rimesso l’8/12/2026 per decisione del medico («metti anche il */
+/* prezzo»): chi arriva da Google deve trovarlo senza cercare la pagina dell’onorario.          */
 /* ------------------------------------------------------------------ */
 const ONORARIO = {
-  MOSTRA: false, // 31/10/2026: il medico preferisce non mostrare l’onorario nelle pagine esame (resta in tariffe e prenota)
+  MOSTRA: true, // 8/12/2026: il medico vuole l’onorario visibile anche nelle pagine esame e in home
   IMPORTO: '80 €',
   IMPORTO_EN: '€80',
   IT: 'Onorario unico di 80 €, uguale per ogni esame: comprende l’esame, il referto scritto consegnato subito e la spiegazione a voce.',
@@ -263,6 +265,11 @@ const T = {
 const TEL2 = '+39 351 374 6102';
 const PRENOTA_BASE = 'https://prenota.studiosusino.it/prenota';
 
+/** Link diretto al modulo di prenotazione con l'esame gia' selezionato: un passaggio in meno. */
+function prenotaEsame(esame, isEN) {
+  return PRENOTA_BASE + '?esame=' + encodeURIComponent(esame.prenotaNome || esame.nome) + (isEN ? '&lang=en' : '');
+}
+
 /* ------------------------------------------------------------------ */
 /* Costruzione della pagina                                            */
 /* ------------------------------------------------------------------ */
@@ -429,12 +436,7 @@ function paginaEsame(esame, info, t, tuttiEsami, isEN) {
   const icona = esame.icona;
   const imgSocial = 'images/og-studio-susino.jpg';
 
-  // Link diretto alla prenotazione con l'esame gia' selezionato: un passaggio in meno.
-  const prenotaUrl =
-    PRENOTA_BASE +
-    '?esame=' +
-    encodeURIComponent(esame.prenotaNome || esame.nome) +
-    (isEN ? '&lang=en' : '');
+  const prenotaUrl = prenotaEsame(esame, isEN);
 
   // Voci dell'indice "In questa pagina", solo per le sezioni presenti
   const indice = [['a-cosa-serve', t.hWhat]];
@@ -495,7 +497,7 @@ ${correlati
   <meta name="twitter:description" content="${esc(description)}">
   <meta name="twitter:image" content="${BASE}/${imgSocial}">
   <link rel="preload" href="fonts/atkinson-hyperlegible-next-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="css/style.css?v=20261031d">
+  <link rel="stylesheet" href="css/style.css?v=20261208">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -594,6 +596,10 @@ ${faq
           <nav class="breadcrumb-nav" aria-label="${t.home}"><ol><li><a href="${isEN ? 'index-en.html' : '/'}">${t.home}</a></li><li><a href="${t.listPage}">${t.scans}</a></li><li aria-current="page">${esc(esame.nome)}</li></ol></nav>
           <h1>${esc(esame.nome)} ${isEN ? 'in Pozzallo' : 'a Pozzallo'}</h1>
           <p>${esc(t.lead(esame.nome))}</p>
+          <div class="btn-stack hero-prenota">
+            <a class="btn btn-primary" href="${esc(prenotaUrl)}" rel="noopener">${t.bookThis}</a>
+            <a class="btn btn-outline" href="tel:+393513746102">${t.call} ${TEL2}</a>
+          </div>
         </div>
         <figure class="hero-figure hero-figure-icona">
           <img src="${icona}?v=20261018" alt="${esc(esame.iconaAlt)}" width="240" height="240">
@@ -664,7 +670,7 @@ ${faq
       <div class="footer-links"><a href="${t.bookPage}">${t.navPrenota}</a> <a href="https://g.page/r/CQUbXzXQvvzqEBM/review" target="_blank" rel="noopener">${t.navRecensione}</a></div>
     </div>
   </footer>
-  <script src="js/main.js?v=20261103" defer></script>
+  <script src="js/main.js?v=20261208" defer></script>
   <!-- Librerie di animazione (usate da js/motion.js); integrity = sha384 dei file del pacchetto npm -->
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js" integrity="sha384-XmJ9SoHtVOHoQUcKvFAzVXwdkKo1Ie3bhmSoIAkcdsHGaIrVJIkmozyq0FJeb/Ly" crossorigin="anonymous" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js" integrity="sha384-wl5TeDVvOWt30Pbf8aSo2ZrzsOjddu3avOBvHe+p+OhJt9gP6w9YXmDkN5DK2/dF" crossorigin="anonymous" defer></script>
@@ -733,6 +739,7 @@ const CAT_SLUG = {
 
 function elencoStatico(lista, paziente, isEN) {
   const more = isEN ? 'Learn more →' : 'Scopri di più →';
+  const book = isEN ? 'Book' : 'Prenota';
   const ordine = CAT_ORDINE[isEN ? 'en' : 'it'];
   const gruppi = new Map(ordine.map((c) => [c, []]));
   for (const e of lista) {
@@ -753,7 +760,8 @@ function elencoStatico(lista, paziente, isEN) {
         `            <li class="exam-item"><div class="exam-item-body">` +
         `<h3 class="exam-item-title"><a href="${href}">${esc(e.nome)}</a></h3>` +
         `<p class="exam-item-sintesi">${esc(sintesi)}</p>` +
-        `<a class="exam-item-more link-arrow" href="${href}">${more}</a></div>` +
+        `<div class="exam-item-azioni"><a class="exam-item-more link-arrow" href="${href}">${more}</a>` +
+        `<a class="exam-item-prenota" href="${esc(prenotaEsame(e, isEN))}" rel="noopener" aria-label="${esc(book + ': ' + e.nome)}">${book}</a></div></div>` +
         `<div class="exam-item-thumb"><img src="${e.icona}?v=20261018" alt="" width="56" height="56" loading="lazy"></div></li>\n`;
     }
     html += '          </ul>\n';
