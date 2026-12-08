@@ -463,6 +463,16 @@ window.ESAMI_PAZIENTE = {
       },
     ],
   },
+  /* DA VERIFICARE: scheda nuova (9/12/2026): indicazioni, svolgimento e durata da confermare */
+  'cute-sottocute': {
+    sintesi: 'Controllo di una cisti, di un nodulo o di un gonfiore superficiale, subito sotto la pelle.',
+    perche:
+      'Si fa quando si vede o si sente al tatto una formazione sotto la pelle (una cisti, una «pallina», un lipoma) e il medico vuole capire di che cosa si tratta.',
+    svolgimento:
+      'Si applica il gel sul punto interessato e si fa scorrere delicatamente la sonda. Dura in genere 15–20 minuti.',
+    cosaControlla:
+      'Si valuta se la formazione contiene liquido (come una cisti) o è solida (come un lipoma), in quale strato si trova, quanto è grande e com’è il rapporto con i tessuti vicini.',
+  },
   'doppler-tsa': {
     sintesi: 'Controllo del flusso del sangue nelle arterie del collo (carotidi).',
     perche:

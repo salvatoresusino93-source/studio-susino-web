@@ -33,7 +33,7 @@ for (const [dati, isEN] of [[carica('esami-data.js'), false], [carica('esami-dat
 
     const blocco =
       `${INIZIO}\n` +
-      `        <h2>${isEN ? 'Related scans' : 'Esami correlati'}</h2>\n` +
+      `        <h2 id="correlati">${isEN ? 'Related scans' : 'Esami correlati'}</h2>\n` +
       `        <ul class="related-list">\n` +
       ids
         .map((r) => `          <li><a href="${SLUG[r]}${isEN ? '-en' : ''}.html">${esc(dati.get(r).nome)}</a></li>`)

@@ -158,7 +158,7 @@ const FAQ_GRUPPI = {
     {
       id: 'fratture',
       verificata: true,
-      esclusi: ['parti-molli'],
+      esclusi: ['parti-molli', 'cute-sottocute'],
       it: {
         q: 'L’ecografia vede le fratture?',
         a: 'L’ecografia vede bene tendini, muscoli, legamenti e la superficie dell’osso, ma non l’interno dell’osso. Se si sospetta una frattura, il primo esame è di solito la radiografia.',
@@ -195,7 +195,7 @@ const FAQ_GRUPPI = {
     {
       id: 'abbigliamento',
       // Le articolazioni hanno gia' una domanda specifica su abiti e creme (scripts/faq-pratiche.js)
-      esclusi: ['spalla', 'ginocchio', 'anca', 'gomito', 'polso-mano', 'caviglia-piede', 'parti-molli'],
+      esclusi: ['spalla', 'ginocchio', 'anca', 'gomito', 'polso-mano', 'caviglia-piede', 'parti-molli', 'cute-sottocute'],
       verificata: true,
       it: {
         q: 'Come conviene vestirsi?',
@@ -209,7 +209,7 @@ const FAQ_GRUPPI = {
     {
       id: 'cisti-lipoma',
       verificata: true,
-      solo: ['parti-molli'],
+      solo: ['parti-molli', 'cute-sottocute'],
       it: {
         q: 'Si capisce se è una cisti o un lipoma?',
         a: 'L’ecografia distingue bene una raccolta di liquido, come una cisti, da una formazione solida, e ne descrive posizione e dimensioni. In molti casi, come per un lipoma, l’aspetto è tipico; quando non lo è, il referto indica gli approfondimenti utili.',
