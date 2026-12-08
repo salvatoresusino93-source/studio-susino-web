@@ -261,7 +261,7 @@ const T = {
 };
 
 const TEL2 = '+39 351 374 6102';
-const PRENOTA_BASE = 'https://referteco-production.up.railway.app/prenota';
+const PRENOTA_BASE = 'https://prenota.studiosusino.it/prenota';
 
 /* ------------------------------------------------------------------ */
 /* Costruzione della pagina                                            */

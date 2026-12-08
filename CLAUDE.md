@@ -3,7 +3,7 @@
 ## Il sito
 Sito vetrina statico (HTML/CSS/JS, nessun framework né build) dello **Studio Ecografico Dr. Salvatore Susino**, medico specialista in Radiologia, via dell'Arno 34, 97016 Pozzallo (RG), presso Arcobaleno Dentisti.
 - Pubblicazione: GitHub Pages dal branch `main` (1–2 minuti dopo il push), dominio `https://studiosusino.it` (file `CNAME`).
-- Prenotazioni online: app esterna RefertEco su `https://referteco-production.up.railway.app/prenota` (repo separato). Il sito rimanda lì.
+- Prenotazioni online: app esterna RefertEco su `https://prenota.studiosusino.it/prenota` (repo separato). Il sito rimanda lì.
 - Lo studio fa solo ecografie ed ecocolordoppler, su appuntamento; referto consegnato al termine dell'esame.
 - Anteprima locale: `python3 -m http.server 8099` (configurazione `static` in `.claude/launch.json`).
 

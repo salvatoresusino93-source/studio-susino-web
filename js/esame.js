@@ -1,5 +1,5 @@
 (function () {
-  const PRENOTA_BASE = 'https://referteco-production.up.railway.app/prenota';
+  const PRENOTA_BASE = 'https://prenota.studiosusino.it/prenota';
   const EN = document.documentElement.lang === 'en';
   const homePage = EN ? 'index-en.html' : 'index.html';
   const listPage = EN ? 'ecografie-en.html' : 'ecografie.html';
