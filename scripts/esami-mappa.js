@@ -33,6 +33,7 @@ const SLUG = {
   'polso-mano': 'ecografia-polso-mano',
   'caviglia-piede': 'ecografia-caviglia-piede',
   'parti-molli': 'ecografia-parti-molli',
+  'cute-sottocute': 'ecografia-cute-sottocute',
   'doppler-tsa': 'ecocolordoppler-carotidi',
   'doppler-aorta': 'ecocolordoppler-aorta-addominale',
   'doppler-arterie-renali': 'ecocolordoppler-arterie-renali',
@@ -49,7 +50,8 @@ const SLUG = {
 const CORRELATI_EXTRA = {
   collo: ['tiroide', 'linfonodi'],
   linfonodi: ['collo', 'tiroide', 'parti-molli'],
-  'parti-molli': ['linfonodi'],
+  'parti-molli': ['cute-sottocute', 'linfonodi'],
+  'cute-sottocute': ['parti-molli', 'linfonodi'],
   anca: ['anca-neonatale'],
   'anca-neonatale': ['anca', 'muscolo-scheletrica'],
   'addome-superiore': ['addome-completo', 'renale'],
@@ -63,7 +65,7 @@ const CORRELATI_EXTRA = {
 const CORRELATI_MANUALI = {
   tiroide: ['collo', 'linfonodi', 'doppler-tsa'],
   'addome-completo': ['addome-superiore', 'addome-inferiore', 'renale', 'apparato-urinario', 'doppler-aorta'],
-  'muscolo-scheletrica': ['spalla', 'ginocchio', 'anca', 'gomito', 'polso-mano', 'caviglia-piede', 'parti-molli', 'anca-neonatale'],
+  'muscolo-scheletrica': ['spalla', 'ginocchio', 'anca', 'gomito', 'polso-mano', 'caviglia-piede', 'parti-molli', 'cute-sottocute', 'anca-neonatale'],
   'doppler-tsa': ['doppler-arti-superiori', 'doppler-arti-inferiori', 'doppler-aorta', 'collo'],
   'doppler-arti-inferiori': ['doppler-arti-superiori', 'doppler-tsa', 'doppler-aorta', 'doppler-arterie-renali'],
 };

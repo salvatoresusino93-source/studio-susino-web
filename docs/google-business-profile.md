@@ -62,6 +62,7 @@ Ecografia gomito | https://studiosusino.it/ecografia-gomito.html
 Ecografia polso e mano | https://studiosusino.it/ecografia-polso-mano.html
 Ecografia caviglia e piede | https://studiosusino.it/ecografia-caviglia-piede.html
 Ecografia parti molli | https://studiosusino.it/ecografia-parti-molli.html
+Ecografia cute e sottocute | https://studiosusino.it/ecografia-cute-sottocute.html
 Ecografia anca neonatale | https://studiosusino.it/ecografia-anca-neonatale.html
 Ecografia linfonodi | https://studiosusino.it/ecografia-linfonodi.html
 Ecocolordoppler carotidi | https://studiosusino.it/ecocolordoppler-carotidi.html

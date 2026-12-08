@@ -463,6 +463,16 @@ window.ESAMI_PAZIENTE = {
       },
     ],
   },
+  /* DA VERIFICARE: scheda nuova (9/12/2026), traduzione di quella italiana */
+  'cute-sottocute': {
+    sintesi: 'A check of a cyst, a nodule or a superficial swelling just under the skin.',
+    perche:
+      'You have it when you can see or feel something under the skin (a cyst, a small lump, a lipoma) and the doctor wants to understand what it is.',
+    svolgimento:
+      'I apply gel to the area and gently move the probe over it. It usually takes 15–20 minutes.',
+    cosaControlla:
+      'I look at whether it contains fluid (like a cyst) or is solid (like a lipoma), which layer it lies in, how large it is and how it relates to the nearby tissues.',
+  },
   'doppler-tsa': {
     sintesi: 'A check of the blood flow in the neck arteries (carotids).',
     perche:
