@@ -1,4 +1,4 @@
-// Pulsante WhatsApp fisso (iniettato su tutte le pagine)
+// Pulsante WhatsApp fisso e barra «Prenota / Chiama» del telefono (iniettati su tutte le pagine)
 (function () {
   if (document.querySelector('.wa-float')) return;
   const en = document.documentElement.lang === 'en';
@@ -14,6 +14,42 @@
     '<span class="wa-label">WhatsApp</span>';
   // Dentro <main>, così ogni contenuto sta in un landmark (regola axe "region")
   (document.querySelector('main') || document.body).appendChild(a);
+
+  // Barra fissa sul telefono (iniettata su tutte le pagine): prenotare e chiamare restano
+  // sempre a portata di dito, senza dover scorrere fino in fondo. Su schermi larghi è
+  // nascosta dal CSS (c'è già «Prenota» nel menu in alto). Sul telefono prende il posto
+  // del pulsante WhatsApp tondo, che entra nella barra.
+  const PRENOTA = 'https://referteco-production.up.railway.app/prenota';
+  // Nelle pagine esame porta al modulo con l'esame già scelto: stesso link del pulsante sotto
+  // il titolo. Solo quello: nell'elenco esami ci sono tanti link diversi, lì resta generico.
+  const conEsame = document.querySelector('.hero-prenota a[href^="' + PRENOTA + '?esame="]');
+  const bar = document.createElement('nav');
+  bar.className = 'azioni-rapide';
+  bar.setAttribute('aria-label', en ? 'Book or call' : 'Prenotare o chiamare');
+
+  const prenota = document.createElement('a');
+  prenota.className = 'azioni-prenota';
+  prenota.href = conEsame ? conEsame.getAttribute('href') : PRENOTA + (en ? '?lang=en' : '');
+  prenota.rel = 'noopener';
+  prenota.innerHTML = '<span class="ico ico-calendar" aria-hidden="true"></span>' + (en ? 'Book online' : 'Prenota online');
+
+  const chiama = document.createElement('a');
+  chiama.className = 'azioni-chiama';
+  chiama.href = 'tel:+393513746102';
+  chiama.setAttribute('aria-label', en ? 'Call +39 351 374 6102' : 'Chiama il +39 351 374 6102');
+  chiama.innerHTML = '<span class="ico ico-phone" aria-hidden="true"></span>' + (en ? 'Call' : 'Chiama');
+
+  const wa = document.createElement('a');
+  wa.className = 'azioni-wa';
+  wa.href = a.href;
+  wa.target = '_blank';
+  wa.rel = 'noopener';
+  wa.setAttribute('aria-label', a.getAttribute('aria-label'));
+  wa.innerHTML = a.querySelector('svg').outerHTML;
+
+  bar.append(prenota, chiama, wa);
+  document.body.appendChild(bar);
+  document.body.classList.add('con-azioni-rapide');
 })();
 
 (function () {
