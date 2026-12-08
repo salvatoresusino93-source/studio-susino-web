@@ -10,6 +10,8 @@
   const slug = window.ESAMI_SLUG || {};
   const EN = document.documentElement.lang === 'en';
   const moreLabel = EN ? 'Learn more →' : 'Scopri di più →';
+  const bookLabel = EN ? 'Book' : 'Prenota';
+  const PRENOTA_BASE = 'https://referteco-production.up.railway.app/prenota';
   const examPage = EN ? 'esame-en.html' : 'esame.html';
 
   const ordine = EN
@@ -89,9 +91,14 @@
             '<p class="exam-item-sintesi">' +
             sintesi +
             '</p>' +
+            '<div class="exam-item-azioni">' +
             '<a class="exam-item-more link-arrow" href="' +
             href +
             '">' + moreLabel + '</a>' +
+            '<a class="exam-item-prenota" rel="noopener" href="' +
+            PRENOTA_BASE + '?esame=' + encodeURIComponent(e.prenotaNome || e.nome) + (EN ? '&amp;lang=en' : '') +
+            '" aria-label="' + bookLabel + ': ' + e.nome + '">' + bookLabel + '</a>' +
+            '</div>' +
             '</div>' +
             '<div class="exam-item-thumb">' +
             '<img src="' +
