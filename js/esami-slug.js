@@ -18,6 +18,7 @@ window.ESAMI_SLUG = {
   "polso-mano": "ecografia-polso-mano",
   "caviglia-piede": "ecografia-caviglia-piede",
   "parti-molli": "ecografia-parti-molli",
+  "cute-sottocute": "ecografia-cute-sottocute",
   "doppler-tsa": "ecocolordoppler-carotidi",
   "doppler-aorta": "ecocolordoppler-aorta-addominale",
   "doppler-arterie-renali": "ecocolordoppler-arterie-renali",

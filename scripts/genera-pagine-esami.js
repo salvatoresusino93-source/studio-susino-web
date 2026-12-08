@@ -807,7 +807,7 @@ for (const [file, lista, paziente, isEN] of [
     if (!html.includes('js/esami-slug.js')) {
       html = html.replace(
         /(<script src="js\/esami-data)/,
-        '<script src="js/esami-slug.js?v=20260803" defer></script>\n  $1'
+        '<script src="js/esami-slug.js?v=20261209" defer></script>\n  $1'
       );
     }
     fs.writeFileSync(p, html, 'utf8');

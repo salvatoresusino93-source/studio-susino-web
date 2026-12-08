@@ -208,6 +208,19 @@ window.ESAMI = [
     prenotaNome: 'Ecografia parti molli',
   },
   {
+    id: 'cute-sottocute',
+    /* TEMP: stessa icona provvisoria di «parti molli», in attesa di un'icona dedicata */
+    icona: 'images/icone/parti-molli.svg',
+    iconaAlt: 'Illustrazione: pelle e tessuti sotto la pelle',
+    nome: 'Ecografia cute e sottocute',
+    categoria: 'Muscolo-scheletrico',
+    /* DA VERIFICARE: descrizione nuova (9/12/2026), ricavata dalla regola data alla segreteria telefonica (ciò che è superficiale, sotto la pelle) */
+    descrizione:
+      'Studia ciò che è superficiale, che si vede o si tocca sotto la pelle: una cisti, un nodulo, una «pallina», un lipoma (nodulo di grasso), un gonfiore, in qualunque parte del corpo. ' +
+      'Utile per capire dove si trova esattamente la formazione, quanto è grande e se contiene liquido o è solida.',
+    prenotaNome: 'Ecografia cute e sottocute',
+  },
+  {
     id: 'doppler-tsa',
     /* TEMP: icona provvisoria Health Icons, da sostituire con icona commissionata */
     icona: 'images/icone/doppler-tsa.svg',

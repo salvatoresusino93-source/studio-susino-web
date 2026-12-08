@@ -28,7 +28,7 @@ const HANNO_GIA_DOLORE = [
   'anca-neonatale',
 ];
 // Pagine scritte a mano che indicano gia' la durata nel testo
-const HANNO_GIA_DURATA = ['tiroide', 'addome-completo', 'doppler-tsa', 'scrotale-testicolare', 'anca-neonatale', 'parti-molli'];
+const HANNO_GIA_DURATA = ['tiroide', 'addome-completo', 'doppler-tsa', 'scrotale-testicolare', 'anca-neonatale', 'parti-molli', 'cute-sottocute'];
 
 const FAQ_PRATICHE = [
   {
@@ -429,7 +429,7 @@ const FAQ_PRATICHE = [
       {
         id: 'creme-parti-molli',
         verificata: true,
-        solo: ['parti-molli'],
+        solo: ['parti-molli', 'cute-sottocute'],
         it: {
           q: "Devo evitare creme o pomate?",
           a: "Sì, evitare creme o pomate sulla zona della tumefazione il giorno dell’esame e scegliere abiti che permettano di scoprirla facilmente.",

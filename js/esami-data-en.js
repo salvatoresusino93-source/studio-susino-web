@@ -208,6 +208,19 @@ window.ESAMI = [
     prenotaNome: 'Ecografia parti molli',
   },
   {
+    id: 'cute-sottocute',
+    /* TEMP: stessa icona provvisoria di «parti molli», in attesa di un'icona dedicata */
+    icona: 'images/icone/parti-molli.svg',
+    iconaAlt: 'Illustration: skin and the tissues beneath it',
+    nome: 'Skin and subcutaneous tissue ultrasound',
+    categoria: 'Musculoskeletal',
+    /* DA VERIFICARE: descrizione nuova (9/12/2026), traduzione di quella italiana */
+    descrizione:
+      'Looks at what is superficial, something you can see or feel under the skin: a cyst, a nodule, a small lump, a lipoma (fatty lump), a swelling, anywhere on the body. ' +
+      'Useful to understand exactly where it is, how large it is and whether it contains fluid or is solid.',
+    prenotaNome: 'Ecografia cute e sottocute',
+  },
+  {
     id: 'doppler-tsa',
     /* TEMP: icona provvisoria Health Icons, da sostituire con icona commissionata */
     icona: 'images/icone/doppler-tsa.svg',
