@@ -11,7 +11,7 @@
   const EN = document.documentElement.lang === 'en';
   const moreLabel = EN ? 'Learn more →' : 'Scopri di più →';
   const bookLabel = EN ? 'Book' : 'Prenota';
-  const PRENOTA_BASE = 'https://referteco-production.up.railway.app/prenota';
+  const PRENOTA_BASE = 'https://prenota.studiosusino.it/prenota';
   const examPage = EN ? 'esame-en.html' : 'esame.html';
 
   const ordine = EN

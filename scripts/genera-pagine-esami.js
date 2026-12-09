@@ -263,7 +263,7 @@ const T = {
 };
 
 const TEL2 = '+39 351 374 6102';
-const PRENOTA_BASE = 'https://referteco-production.up.railway.app/prenota';
+const PRENOTA_BASE = 'https://prenota.studiosusino.it/prenota';
 
 /** Link diretto al modulo di prenotazione con l'esame gia' selezionato: un passaggio in meno. */
 function prenotaEsame(esame, isEN) {
@@ -670,7 +670,7 @@ ${faq
       <div class="footer-links"><a href="${t.bookPage}">${t.navPrenota}</a> <a href="https://g.page/r/CQUbXzXQvvzqEBM/review" target="_blank" rel="noopener">${t.navRecensione}</a></div>
     </div>
   </footer>
-  <script src="js/main.js?v=20261208" defer></script>
+  <script src="js/main.js?v=20261208b" defer></script>
   <!-- Librerie di animazione (usate da js/motion.js); integrity = sha384 dei file del pacchetto npm -->
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js" integrity="sha384-XmJ9SoHtVOHoQUcKvFAzVXwdkKo1Ie3bhmSoIAkcdsHGaIrVJIkmozyq0FJeb/Ly" crossorigin="anonymous" defer></script>
   <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js" integrity="sha384-wl5TeDVvOWt30Pbf8aSo2ZrzsOjddu3avOBvHe+p+OhJt9gP6w9YXmDkN5DK2/dF" crossorigin="anonymous" defer></script>

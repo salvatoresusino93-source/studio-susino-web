@@ -3,7 +3,7 @@
 ## Il sito
 Sito vetrina statico (HTML/CSS/JS, nessun framework né build) dello **Studio Ecografico Dr. Salvatore Susino**, medico specialista in Radiologia, via dell'Arno 34, 97016 Pozzallo (RG), presso Arcobaleno Dentisti.
 - Pubblicazione: GitHub Pages dal branch `main` (1–2 minuti dopo il push), dominio `https://studiosusino.it` (file `CNAME`).
-- Prenotazioni online: app esterna RefertEco su `https://referteco-production.up.railway.app/prenota` (repo separato). Il sito rimanda lì.
+- Prenotazioni online: app esterna RefertEco su `https://prenota.studiosusino.it/prenota` (repo separato). Il sito rimanda lì.
   L'indirizzo del modulo è scritto in: `scripts/genera-pagine-esami.js` (`PRENOTA_BASE`, pagine esame ed elenco), `js/main.js` (barra fissa del telefono), `js/esami-list.js`, `js/esame.js`, `js/booking-config.js`, `index(-en).html`, `prenota(-en).html` e nelle 5 pagine esame scritte a mano (+ `-en`). Se cambia, va cambiato ovunque.
 - Sul telefono `js/main.js` aggiunge a tutte le pagine una barra fissa in basso con «Prenota online», «Chiama» e WhatsApp (stile `.azioni-rapide` in `css/style.css`). Nelle pagine esame «Prenota» apre il modulo con l'esame già scelto.
 - Onorario (80 €) visibile in home, nelle pagine esame (riquadro «In breve» e sezione «Quanto costa»), in `prenota.html` e `tariffe.html`: decisione del medico dell'8/12/2026 (`ONORARIO.MOSTRA = true` nel generatore).

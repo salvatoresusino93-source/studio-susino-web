@@ -5,7 +5,7 @@
 })(typeof window !== 'undefined' ? window : null, function (root) {
   'use strict';
 
-  const BOOKING_ORIGIN = 'https://referteco-production.up.railway.app';
+  const BOOKING_ORIGIN = 'https://prenota.studiosusino.it';
   const BOOKING_PATH = '/prenota';
 
   function allowedExamNames(exams) {
